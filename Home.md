@@ -1,4 +1,4 @@
-Hello my friends, my name’s Tin Tran – you can call me Tin. I love [Street Workout](http://tintran.org/street-workout-la-gi-tap-street-workout-o-viet-nam.html), Sports and Watching Tennis. Besides, I also like collecting [blogger template](http://tintran.org/thu-thuat-marketing/tao-blogspot/theme-blogspot). 
+Hello my friends, my name’s [Tin Tran](http://tintran.org/about-tin) – you can call me Tin. I love [Street Workout](http://tintran.org/street-workout-la-gi-tap-street-workout-o-viet-nam.html), Sports and Watching Tennis. Besides, I also like collecting [blogger template](http://tintran.org/thu-thuat-marketing/tao-blogspot/theme-blogspot). 
 
 ## Tin Tran’s story
 
